@@ -72,7 +72,7 @@ export default function Topbar() {
         <div>
           <h1 className="text-2xl font-bold">
             {greeting}
-            {name && <span>, {name}!</span>}
+            {name &&<span>, {name}!</span>}
           </h1>
 
           <p

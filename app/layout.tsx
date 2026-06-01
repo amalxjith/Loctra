@@ -4,7 +4,7 @@ import { PlayerProvider } from "@/src/context/PlayerContext";
 
 
 export const metadata: Metadata = {
-  title: "Spotify Clone",
+  title: "Localfy",
   description: "Music Player App",
 };
 

@@ -15,7 +15,7 @@ export default function Sidebar() {
       {/* Logo */}
       <div>
         <h1 className="text-3xl font-bold text-green-500">
-          Trackify
+          Loctra
         </h1>
       </div>
 
