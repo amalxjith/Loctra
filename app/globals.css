@@ -24,3 +24,108 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* ===== CUSTOM RANGE SLIDER ===== */
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+
+  width: 100%;
+
+  background: transparent;
+
+  cursor: pointer;
+}
+
+/* ===== WEBKIT TRACK ===== */
+
+input[type="range"]::-webkit-slider-runnable-track {
+  height: 4px;
+
+  background: #4b5563;
+
+  border-radius: 999px;
+}
+
+/* ===== WEBKIT THUMB ===== */
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+
+  margin-top: -4px;
+
+  width: 12px;
+  height: 12px;
+
+  border-radius: 999px;
+
+  background: #1db954;
+
+  border: none;
+
+  transition: 0.2s;
+}
+
+input[type="range"]:hover::-webkit-slider-thumb {
+  transform: scale(1.1);
+}
+
+/* ===== FIREFOX TRACK ===== */
+
+input[type="range"]::-moz-range-track {
+  height: 4px;
+
+  background: #4b5563;
+
+  border-radius: 999px;
+}
+
+/* ===== FIREFOX THUMB ===== */
+
+input[type="range"]::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+
+  border: none;
+
+  border-radius: 999px;
+
+  background: #1db954;
+}
+
+/* ===== CUSTOM SCROLLBAR ===== */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #52525b;
+
+  border-radius: 999px;
+
+  border: 2px solid transparent;
+
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #71717a;
+
+  border: 2px solid transparent;
+
+  background-clip: content-box;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+
+  scrollbar-color: #52525b transparent;
+}
